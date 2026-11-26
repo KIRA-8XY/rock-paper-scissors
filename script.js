@@ -22,7 +22,7 @@ function playGame(){
 
     if (humanScore === 5){
         results.textContent = "You won the game!";
-    } else {
+    } else if (computerScore === 5) {
         results.textContent = 'The computer won the game.';
     }
 

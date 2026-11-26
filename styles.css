@@ -12,3 +12,8 @@ section{
 div#buttons{
     margin-bottom: 1rem;
 }
+
+#results,
+#scores {
+    min-height: 1.5em;
+}

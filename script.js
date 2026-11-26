@@ -20,13 +20,12 @@ function getHumanChoice(){
 
 function playGame(){
 
-    if (humanScore > computerScore){
+    if (humanScore === 5){
         results.textContent = "You won the game!";
-    } else if (computerScore > humanScore){
-        results.textContent = 'The computer won the game.';
     } else {
-        results.textContent = 'The game was a tie.';
+        results.textContent = 'The computer won the game.';
     }
+
 
 }
 
@@ -44,6 +43,8 @@ function playRound(humanChoice){
             computerScore++;
             results.textContent = 'You lose.';
         }
+        scores.textContent = `Your score: ${humanScore}; Computer's score: ${computerScore}`;
+        playGame()
     }
 
 
@@ -56,3 +57,5 @@ paperButton.addEventListener('click', () => playRound('paper'));
 scissorsButton.addEventListener('click', () => playRound('scissors'));
 
 const results = document.querySelector('#results');
+const scores = document.querySelector('#scores');
+

@@ -1,0 +1,14 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+}
+
+section{
+    text-align: center;
+}
+
+div#buttons{
+    margin-bottom: 1rem;
+}

@@ -30,6 +30,9 @@ function playGame(){
 }
 
 function playRound(humanChoice){
+        if (humanScore >= 5 || computerScore >= 5){
+            return;
+        }
 
         humanChoice = humanChoice.toLowerCase();
         const computerChoice = getComputerChoice();

@@ -32,13 +32,6 @@ function playGame(){
         }
     }
 
-    for (let i=0; i<5 ; i++){
-        const humanSelection = getHumanChoice()
-        const computerSelection = getComputerChoice()
-
-        playRound(humanSelection, computerSelection)
-    }
-
     if (humanScore > computerScore){
         console.log("You won the game!")
     } else if (computerScore > humanScore){
@@ -50,3 +43,7 @@ function playGame(){
 }
 
 playGame()
+
+const rockButton = document.querySelector('#rockButton')
+const paperButton = document.querySelector('#paperButton')
+const scissorsButton = document.querySelector('#scissorsButton')
